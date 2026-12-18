@@ -1,0 +1,180 @@
+<!doctype html><html lang="en"><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Market Academy</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6ef;color:#143d37;font:16px/1.5 system-ui}main{max-width:1100px;margin:auto;padding:28px 5%}header,nav,.line{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:28px}b{font-size:20px;letter-spacing:-.6px}h1{font-size:clamp(30px,5vw,54px);letter-spacing:-.055em;line-height:1.08;margin:18px 0}h2{letter-spacing:-1px}small,label{display:block;font-weight:600}section,article,form{padding:24px;background:white;border-radius:20px;margin:14px 0;border:1px solid #dce4da}section{background:#104c41;color:white;padding:36px;border:0}section small{color:#ceef87;letter-spacing:2px}button,input,select{font:inherit;padding:11px 16px;border:1px solid #ccd9d3;border-radius:10px;color:inherit;background:white}button{cursor:pointer;font-weight:650;background:#d6f58c;border:0;color:#143d37}button:hover,button.active{background:#186254;color:white}nav button,header button{background:transparent;padding:9px}input,select{width:100%;margin:6px 0 16px}progress{accent-color:#287762;width:100%}article{overflow-wrap:anywhere}aside{background:#fff2cc;padding:12px;border-radius:12px;margin:12px 0}#login{display:grid;grid-template-columns:1.2fr 1fr;margin:7vh auto;background:white;border-radius:26px;overflow:hidden}#login>*{border:0;margin:0;border-radius:0;padding:clamp(25px,5vw,58px)}#login form{align-self:center}svg{max-width:340px;width:100%;display:block;margin:auto}.screen{position:relative;aspect-ratio:16/9;background:#111;overflow:hidden;border-radius:14px}.screen iframe{width:100%;height:100%;}.line{justify-content:space-between}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,275px),1fr));gap:12px}fieldset{border:1px solid #ccd9d3;border-radius:14px;margin:16px 0}#msg{position:sticky;top:8px;z-index:4}#msg:empty{display:none}@media(max-width:700px){#login{display:block;margin:0}svg{height:145px}section{padding:22px}}
+button:disabled{opacity:.5;cursor:wait}#preview iframe{border-radius:14px;border:0}</style><style>
+:root{--ink:#192545;--blue:#4d46ce;--line:#e2e6f1}body{background:#f5f6fc;color:var(--ink);font:15px/1.55 'Segoe UI',sans-serif}main{max-width:1340px;padding:24px 4%}header{margin-bottom:22px}header b{display:flex;align-items:center;gap:11px;font-size:22px;letter-spacing:-.9px}header b:before{content:'M';display:grid;place-items:center;background:var(--blue);color:white;width:40px;height:40px;border-radius:13px;font-weight:900;box-shadow:0 5px 12px #4438bf25}button{background:var(--blue);color:white;padding:12px 20px;transition:.18s}button:hover,button.active{background:#353197;color:white}nav,article,form,section{border:1px solid var(--line);box-shadow:0 5px 20px #17235304}nav{background:white;border-radius:16px;padding:7px;margin-bottom:24px;gap:4px}nav button,header button{color:#556180;padding:10px 16px}nav button.active{color:var(--blue);background:#eeedff}article,form{border-radius:17px}input,select,fieldset{border-color:#dce0ed;color:var(--ink)}input,select{padding:13px;background:#fafbfe}input:focus,select:focus{outline:3px solid #dcdafe}input,progress{accent-color:var(--blue)}label{font-size:14px}section{background:#20265b;color:white}section small,.eyebrow{font-size:11px;letter-spacing:2px;color:#bbbfff;font-weight:750}h1,h2{font-weight:700}h2{font-size:25px}p{color:#64718c}#login{max-width:1050px;margin:5vh auto;grid-template-columns:1.1fr 1fr;box-shadow:0 24px 80px #20346612;border:1px solid var(--line)}#login section{background:radial-gradient(ellipse at 90% 100%,#5247ba,transparent 70%),#20265b;padding:48px 44px 22px}#login form{padding:44px 13%}#login h1{font-size:clamp(36px,4vw,54px);margin-bottom:10px}#login h2{font-size:34px;margin:10px 0 0;letter-spacing:-1.5px}#login p{margin:6px 0 26px}#login section p{color:#d0d5ff;margin-bottom:0;font-size:16px}#login button{margin-top:12px}.eyebrow{color:var(--blue)}.hero{display:flex;align-items:center;justify-content:space-between;background:radial-gradient(circle at 90% 40%,#5048b9,transparent 52%),#20265b;padding:30px 38px;overflow:hidden}.hero h1{font-size:clamp(28px,4vw,43px)}.hero svg{width:220px;margin:0}.hero button{background:#ffcb78;color:#28214e;margin-top:18px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:20px 0 32px}.stats article{margin:0;padding:20px}.stats b{display:block;font-size:32px;letter-spacing:-1px}.stats small{color:#636e88}.stats i{float:right;font-style:normal;color:#5445c9;background:#eeebff;padding:6px 11px;border-radius:10px;font-size:21px}.stats article:nth-child(even) i{background:#dcf6ed;color:#15775e}.filters{display:flex;gap:12px}.filters>*{width:auto;margin:0;background:white}.empty{text-align:center;padding:40px}.empty h2{margin:8px}.empty p{margin:0 auto 18px}#msg{background:#fff1cd;border:1px solid #ffdb8d}.grid{gap:18px}.grid article{margin:0}.grid small{color:var(--blue)}.screen{max-width:900px;margin:auto}#test form,form[data-a=password],form[data-a=course]{max-width:780px;margin:24px auto}#test label{background:#f3f5ff;padding:12px;margin:8px 0;border-radius:10px}#test input{margin:0 12px 0 0}progress{height:10px}
+@media(max-width:780px){.stats{grid-template-columns:1fr 1fr;gap:8px}.stats article{padding:12px}.stats i{display:none}.hero svg{display:none}.hero{padding:24px}#login section,#login form{padding:24px}#login section p{display:none}#login svg{height:128px}nav{flex-wrap:nowrap;overflow:auto}nav button{white-space:nowrap}.filters{width:100%;flex-wrap:wrap}.filters>*{min-width:0;flex:1}header{gap:5px}header span{font-size:13px}}
+</style>
+
+<main><aside id=msg></aside><div id=app></div></main>
+<script>
+let data,page='',player,timer,allowed,busy=false,lesson
+const $=s=>document.querySelector(s),app=$('#app'),esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),notice=s=>$('#msg').textContent=s
+async function api(action,body={}){
+let res=await fetch('index.php',{method:'POST',headers:{'X-LMS':'1'},body:JSON.stringify({...body,action})}),r=await res.json()
+if(r.error){if(r.error==='Sign in again')login();throw Error(r.error)}return r}
+window.onunhandledrejection=e=>notice(e.reason.message)
+const brand='<b>Market Academy</b>',field=(name,label,type='text',extra='')=>`<label>${label}<input required name="${name}" type="${type}" ${extra}></label>`,pw=field('password','Password','password'),select=(name,label,opts)=>`<label>${label}<select name="${name}">${opts.map(x=>'<option>'+esc(x)+'</option>').join('')}</select></label>`
+function stop(){if(pdfUrl){URL.revokeObjectURL(pdfUrl);pdfUrl=null}cancelLookup();clearInterval(timer);player?.destroy?.();player=null;lesson=null}
+const art="<svg viewBox=\"0 0 380 265\" aria-hidden=\"true\">\n<circle cx=\"187\" cy=\"143\" r=\"115\" fill=\"#ffffff\" opacity=\".07\"/><g stroke=\"#a9a7ff\" fill=\"none\" stroke-width=\"1.5\"><ellipse cx=\"188\" cy=\"144\" rx=\"180\" ry=\"59\" transform=\"rotate(-20 188 144)\" opacity=\".5\"/><circle cx=\"53\" cy=\"80\" r=\"5\"/><circle cx=\"329\" cy=\"186\" r=\"6\"/></g>\n<g fill=\"#ffd18a\"><path id=\"star\" d=\"M75 20l4 13 13 4-13 4-4 13-4-13-13-4 13-4Z\"/><use href=\"#star\" x=\"227\" y=\"73\"/><use href=\"#star\" x=\"-16\" y=\"159\"/></g>\n<ellipse cx=\"194\" cy=\"235\" rx=\"125\" ry=\"14\" fill=\"#161846\" opacity=\".48\"/>\n<path d=\"M86 191h204v42H86a21 21 0 0 1 0-42\" fill=\"#70daca\"/><path d=\"M90 200h197v24H90a12 12 0 0 1 0-24\" fill=\"#f4fffb\"/><path d=\"M273 149H106v45h167a22 22 0 0 0 0-45\" fill=\"#ffad65\"/><path d=\"M109 158h161a13 13 0 0 1 0 26H109\" fill=\"#fff3da\"/><path d=\"M131 163h25v47l-13-10-12 10\" fill=\"#ff787e\"/>\n<path d=\"M117 84v48q72 42 141 0V84\" fill=\"#9f9afa\"/><path d=\"M117 84v25l71 28 70-28V84\" fill=\"#7066db\"/><path d=\"M58 77l130-53 132 53-132 54z\" fill=\"#c2beff\"/><path d=\"M58 77v9l130 54 132-54v-9l-132 54z\" fill=\"#887de6\"/><path d=\"M188 77l88 16v49\" fill=\"none\" stroke=\"#ffcb78\" stroke-width=\"5\"/><circle cx=\"188\" cy=\"77\" r=\"8\" fill=\"#fff0be\"/><path d=\"M277 127l-10 29h19Z\" fill=\"#ffca67\"/>\n</svg>\r\n"
+let activeCourse,units=[],pdfUrl
+function library(catalog){return `<div class=line><h2>Course library</h2>${data.me.role==='Super Admin'?`<button onclick="show('Publish')">＋ Create course</button>`:''}</div><div class=grid>${catalog.map((x,k)=>`<article><small>${x.live?'PUBLISHED':'DRAFT'} · ${esc(x.job==='*'?'Everyone':x.job)}</small><h2>${esc(x.title)}</h2><p>${x.total} materials · ${x.points} points</p><button onclick="outline(data.catalog[${k}])">Open course →</button></article>`).join('')}</div>`}
+async function outline(x=activeCourse){
+ stop();notice('');activeCourse=x
+ let {cid,uid}=x,admin=data.me.role==='Super Admin',student=data.me.role==='Student',edit=admin&&!uid
+ units=(await api('outline',{cid,uid})).items
+ let blocked=false
+ app.innerHTML=`<header>${brand}<button onclick="refresh()">← Back to ${uid?'progress':'courses'}</button></header>
+ <section class=hero><div><small>${uid?esc(x.name):x.live?'PUBLISHED':'DRAFT'} · ${esc(x.job==='*'?'Everyone':x.job)}</small><h1>${esc(x.title)}</h1>${units.length} materials · ${units.reduce((n,m)=>n+m.points,0)} points · ${x.required?'Mandatory':'Optional'}</div>${edit&&!x.live&&units.length?`<button onclick="publishCourse()">Publish course →</button>`:''}</section>
+ <h2>Course materials</h2>
+ ${units.map((m,k)=>{let locked=blocked;blocked=blocked||!m.passed;return `<article class=line><div><small class=eyebrow>${String(k+1).padStart(2,'0')} · ${m.kind.toUpperCase()} ${m.points?' · '+m.points+' pts':''} ${m.duration?' · '+(uid?m.pos+' / ':'')+m.duration+' sec':''}</small><b>${esc(m.title)}</b>${uid?'<small>'+(m.passed?'✓ Completed':locked?'Locked':'Ready')+(m.tries?' · '+m.tries+' attempts':'')+'</small>':''}</div>${student?`<button ${locked?'disabled':''} onclick="watchLesson(${k})">${locked?'Locked':m.passed?'Review':'Open →'}</button>`:edit&&!x.live?`<button onclick="removeDraftItem(${m.id})">Remove</button>`:admin&&uid&&m.kind==='Video'?`<button onclick="editVideo(${k})">Edit progress</button>`:''}</article>`}).join('')||'<article class=empty>Add the first material to start building this course.</article>'}
+ ${edit?`<article><small class=eyebrow>ADD MATERIAL</small><p>${x.live?'New materials will be visible immediately.':'Add materials in the order learners should complete them.'}</p><div class=line>${['Video','Document','Quiz','Exam'].map(kind=>`<button onclick="builder('${kind}')">＋ ${kind}</button>`).join('')}</div></article><div id=builder></div>`:''}`
+ window.scrollTo(0,0)
+}
+async function removeDraftItem(mid){if(confirm('Remove this material from the draft?')){await api('removeDraftItem',{cid:activeCourse.cid,mid});await outline()}}
+async function publishCourse(){await api('publish',{cid:activeCourse.cid});page='Courses';await refresh();notice('Course published.')}
+async function editVideo(k){let m=units[k],pos=prompt('Watched seconds (0–'+m.duration+')',m.pos);if(pos!==null&&/^\d+$/.test(pos)){await api('adjust',{cid:activeCourse.cid,uid:activeCourse.uid,mid:m.id,pos});await outline()}}
+function builder(kind){
+ cancelLookup();notice('')
+ let content=kind==='Video'?field('url','YouTube URL','url','oninput="lookupDuration(this)"')+'<input type=hidden name=duration><output aria-live=polite>Duration will load automatically.</output><div id=preview style="max-width:480px"></div>':kind==='Document'?'<label>Upload a PDF (up to 5 MB)<input type=file name=file accept="application/pdf"></label><label>Or enter a document link<input name=url type=url placeholder="https://"></label>':field('points','Points for passing','number','min=1 max=10000 value=10')+`<div id=questions>${question()}</div><button type=button onclick="$('#questions').insertAdjacentHTML('beforeend',question())">＋ Question</button> `
+ $('#builder').innerHTML=`<form data-a=material><h2>Add ${kind}</h2><input type=hidden name=kind value="${kind}">${field('title',kind+' title')+content}<button id=publish ${kind==='Video'?'disabled':''}>Add to course</button></form>`
+ $('#builder').scrollIntoView({behavior:'smooth'})
+}
+async function saveMaterial(f,d){
+ d.cid=activeCourse.cid
+ if(d.kind==='Video'){d.video=youtubeId(d.url);if(!d.video||!Number(d.duration))return notice('Wait for the video duration.')}
+ else if(d.kind==='Document'){
+ let file=f.elements.file.files[0];delete d.file
+ if(!!file===!!d.url)return notice('Choose one PDF or one document link.')
+ if(file){if(file.size>5242880)return notice('PDF limit is 5 MB.')
+ d.pdf=await new Promise((resolve,reject)=>{let r=new FileReader();r.onload=()=>resolve(r.result.split(',')[1]);r.onerror=()=>reject(Error('Unable to read PDF'));r.readAsDataURL(file)})}
+ }else d.quiz=Array.from(f.querySelectorAll('fieldset'),s=>Array.from(s.querySelectorAll('input,select'),n=>n.value))
+ await api('material',d);await outline();notice('Material added.')
+}
+function showDoc(src){
+ let pdf=src.startsWith('pdf:')
+ if(pdf)pdfUrl=URL.createObjectURL(new Blob([Uint8Array.from(atob(src.slice(4)),c=>c.charCodeAt(0))],{type:'application/pdf'}))
+ $('#test').innerHTML=`<article><a href="${esc(pdf?pdfUrl:src)}" target="_blank" rel="noopener noreferrer" onclick="$('#readDone').disabled=false">Open document ↗</a><p>After reading, confirm completion to continue.</p><button id=readDone disabled onclick="markRead()">Mark as read</button></article>`
+}
+async function markRead(){await api('read',{cid:activeCourse.cid,mid:lesson.id});await outline()}
+
+function overview(){
+const {me,rows,rank,catalog}=data,student=me.role==='Student',root=me.role==='Super Admin',req=rows.filter(x=>x.required),count=a=>a.filter(x=>x.passed).length,next=rows.findIndex(x=>!x.passed),points=rank.find(x=>x.id===me.id)?.score||0
+let stats=student?[['Assigned courses',rows.length],['Completed',count(rows)],['Mandatory passed',count(req)+' / '+req.length],['Points earned',points]]:[['Learners',rank.length],['Courses',catalog.length],['Mandatory passed',count(req)+' / '+req.length],['Courses completed',count(rows)]]
+return `<section class=hero><div><small>${student?esc(me.job):'TRAINING OVERVIEW'}</small><h1>Welcome, ${esc(me.name)}</h1><div>${student?(next<0?'You’re up to date.':'Up next · '+esc(rows[next].title)):'Manage learning and track your team’s progress.'}</div>${student&&next>=0?`<button onclick="outline(data.rows[${next}])">Continue learning →</button>`:root?`<button onclick="show('Publish')">＋ Create course</button>`:''}</div>${art}</section>
+<div class=stats>${stats.map(([label,n],k)=>`<article><i>${['◎','▤','✓','☆'][k]}</i><small>${label}</small><b>${n}</b></article>`).join('')}</div>
+<div class=line><h2>${student?'My learning':'Learning progress'}</h2>${rows.length?`<div class=filters><input aria-label="Search" id=find placeholder="${student?'Search courses':'Learner, job or course'}" oninput="filterRows()"><select id=stage aria-label="Filter progress" onchange="filterRows()"><option>All statuses</option><option>Mandatory</option><option>In progress</option><option>Passed</option><option>Not started</option></select></div>`:''}</div>`
+}
+function filterRows(){
+let n=0
+document.querySelectorAll('.grid article').forEach((el,k)=>{let x=data.rows[k];el.hidden=![x.title,x.name,x.job].join(' ').toLowerCase().includes($('#find').value.toLowerCase())||![true,x.required,x.started&&!x.passed,x.passed,!x.started][$('#stage').selectedIndex];if(!el.hidden)n++})
+$('#nothing').hidden=n>0
+}
+function resetScreen(){stop();notice('');app.innerHTML=`<header>${brand}<button onclick="api('logout').then(login)">Sign out</button></header><form data-a=password><small class=eyebrow>FIRST SIGN-IN</small><h2>Secure your account</h2><p>Replace the temporary password before opening your dashboard.</p>${field('old','Temporary password','password')+field('password','New password (10+ characters)','password','minlength=10')}<button>Save and continue →</button></form>`}
+
+function login(){stop();data=null;activeCourse=null;units=[];page='';app.innerHTML=`<header>${brand}</header><div id=login><section><small>RETAIL LEARNING HUB</small><h1>Learn today.<br>Lead tomorrow.</h1><p>Build practical skills for every shift.</p>
+${art}</section>
+<form data-a=login><small class=eyebrow>STAFF PORTAL</small><h2>Welcome back</h2><p>Sign in to Market Academy.</p>${field('name','Username')+pw}<button style="width:100%">Sign in →</button></form></div>`}
+async function refresh(){data=await api('state');if(data.reset)return resetScreen();show(page)}
+function show(p){stop();notice('');let {me,rank,rows,jobs,users,catalog}=data,student=me.role==='Student',root=me.role==='Super Admin',tabs=[student?'My courses':'Progress','Ranking',...(!student?['Courses']:[]),...(root?['People','Publish']:[]),'Account'];page=p||tabs[0]
+let html='',req=rows.filter(x=>x.required),done=req.filter(x=>x.passed).length
+if(page===tabs[0])html=overview()+'<div class=grid>'+(rows.map((x,k)=>`<article><small>${student?'':esc(x.name)+' · '+esc(x.job)+' · '}${x.required?'Mandatory':'Optional'} · ${x.points} pts</small><h2>${esc(x.title)}</h2><progress max=${x.duration} value=${x.pos}></progress><p>${x.pos} of ${x.duration} materials completed</p><button onclick="outline(data.rows[${k}])">${student?'Open course':'View progress'} →</button></article>`).join('')||`<article class=empty><small>LEARNING PATH</small><h2>No assignments yet</h2><p>Courses appear here when a learner’s designation matches a published course.</p>${root?"<button onclick=show('People')>Manage learners →</button>":''}</article>`)+'</div><article hidden id=nothing>No matching assignments.</article>'
+if(page==='Ranking')html='<h2>Points ranking</h2>'+rank.map((x,k)=>`<article class=line><b>#${rank.findIndex(y=>y.score===x.score)+1} &nbsp; ${esc(x.name)}</b>${x.score} pts</article>`).join('')
+if(page==='Courses')html=library(catalog)
+if(page==='People')html=`<div class=grid><form data-a=user><h2>Create account</h2>${field('name','Username')+field('password','Initial password (10+ characters)','password','minlength=10')+select('role','Role',['Student','Admin','Super Admin'])+select('job','Designation',jobs)}<button>Create user</button></form><form data-a=job><h2>Designations</h2>${jobs.map(esc).join(' · ')}<p></p>${field('job','New designation')}<button>Add designation</button></form></div>`+users.map(x=>`<article><b>${esc(x.name)}</b> · ${esc(x.role)} · ${esc(x.job)}<p>${esc(x.ip)} ${x.seen?new Date(x.seen*1000).toLocaleString():''}</p><small>${esc(x.device)}</small>${x.id!==me.id?`<button onclick="unlock(${x.id})">End session</button>`:''}</article>`).join('')
+if(page==='Publish')html=`<form data-a=course><small class=eyebrow>STEP 1 · COURSE DETAILS</small><h2>Create course</h2>${field('title','Course title')+select('job','Designation (* means everyone)',['*',...jobs])}<label><input type=checkbox style="width:auto" name=required checked> Mandatory</label><p>Next, add videos, documents, quizzes or exams.</p><button>Create and add materials →</button></form>`
+if(page==='Account')html=`<form data-a=password><h2>Change password</h2>${field('old','Current password','password')+field('password','New password (10+ characters)','password','minlength=10')}<button>Save</button></form>`
+if(page==='Ranking'&&!rank.length)html+='<article>No learners yet. Scores will appear after enrollment.</article>'
+if(page==='Courses'&&!catalog.length)html+='<article>Create a course to start adding materials.</article>'
+app.innerHTML=`<header>${brand}<span>${esc(me.name)} · ${me.role} <button onclick="api('logout').then(login)">Sign out</button></span></header><nav>${tabs.map(t=>`<button class="${page===t?'active':''}" onclick="show('${t}')">${t==='Progress'?'Dashboard':t==='Ranking'?'Leaderboard':t==='Publish'?'Create course':t}</button>`).join('')}</nav>${html}`}
+let previewPlayer,lookupTimer,lookupVersion=0
+function cancelLookup(){
+ lookupVersion++
+ clearInterval(lookupTimer)
+ previewPlayer?.destroy?.()
+ previewPlayer=null
+}
+function youtubeId(link){
+ try{
+ let u=new URL(link),host=u.hostname.replace(/^(www|m)\./,''),parts=u.pathname.split('/')
+ let id=host==='youtu.be'?parts[1]:host==='youtube.com'?(parts[1]==='watch'?u.searchParams.get('v'):['shorts','embed'].includes(parts[1])?parts[2]:''):''
+ return /^https?:$/.test(u.protocol)&&/^[a-zA-Z0-9_-]{11}$/.test(id||'')?id:''
+ }catch{return ''}
+}
+function lookupDuration(input){
+ cancelLookup()
+ let v=lookupVersion,f=input.form,box=f.querySelector('#preview'),status=f.querySelector('output'),publish=f.querySelector('#publish'),id=youtubeId(input.value)
+ box.innerHTML=''
+ f.elements.duration.value=''
+ publish.disabled=true
+ status.textContent=input.value?'Enter a valid YouTube video link.':'Duration will appear here automatically.'
+ if(!id)return
+ status.textContent='Reading video duration…'
+ let ticks=0
+ function fail(){
+ if(v!==lookupVersion)return
+ cancelLookup()
+ publish.disabled=true
+ f.elements.duration.value=''
+ box.innerHTML='<button type="button" onclick="lookupDuration(this.form.elements.url)">Retry</button>'
+ status.textContent='Could not read this video. Check the link and embedding settings.'
+ }
+ function read(){
+ if(v!==lookupVersion)return
+ let seconds=Math.floor(previewPlayer?.getDuration?.()||0)
+ if(!Number.isFinite(seconds)||seconds<1)return
+ clearInterval(lookupTimer)
+ f.elements.duration.value=String(seconds)
+ status.textContent='Video duration · '+Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0')+' ('+seconds+' seconds)'
+ publish.disabled=false
+ }
+ lookupTimer=setInterval(()=>{
+ if(v!==lookupVersion)return
+ if(++ticks>100)return fail()
+ if(!previewPlayer&&window.YT?.Player){
+ box.innerHTML='<div id="previewFrame"></div>'
+ try{previewPlayer=new YT.Player('previewFrame',{width:'100%',height:260,videoId:id,playerVars:{origin:location.origin,playsinline:1,rel:0},events:{onReady:read,onStateChange:read,onError:fail}})}catch{return fail()}
+ }
+ if(ticks===15)status.textContent='Press Play in the preview to load the duration.'
+ read()
+ },350)
+}
+
+function question(){return '<fieldset>'+['Question','Choice 1','Choice 2','Choice 3'].map(x=>field('q',x)).join('')+select('q','Correct choice',['1','2','3'])+'</fieldset>'}
+async function unlock(uid){await api('unlock',{uid});await refresh()}
+
+document.onsubmit=async e=>{e.preventDefault();let f=e.target,a=f.dataset.a,d=Object.fromEntries(new FormData(f));if(a==='course'||a==='material'){let btn=f.querySelector('button:not([type=button])');if(btn.disabled)return;btn.disabled=true;try{if(a==='material')return await saveMaterial(f,d);let result=await api('course',d);page='Courses';data=await api('state');return await outline(data.catalog.find(x=>x.cid===result.cid))}finally{btn.disabled=false}}
+if(a==='submit'){let r=await api(a,{cid:activeCourse.cid,mid:lesson.id,answers:Object.values(d)});if(!r.pass)return notice(r.score+' correct. Answer every question correctly to pass.');await outline();notice('Passed! Points updated.');return}
+let result=await api(a,d);if(result.activation){if(!f.elements.code)f.querySelector('button').insertAdjacentHTML('beforebegin',field('code','Activation code'));f.elements.code.focus();notice('Enter your private activation code to continue.');return}await refresh();if(a!=='login')notice('Saved successfully.') }
+</script>
+
+<script>
+async function watchLesson(k){
+let x=lesson=units[k],cid=activeCourse.cid,mid=x.id,r=await api('start',{cid,mid});allowed=r.pos
+app.innerHTML=`<button onclick="outline()">← Course materials</button><h2>${esc(x.title)}</h2><div id=video></div><div id=test></div>`
+if(r.doc)return showDoc(r.doc);if(r.quiz)return exam(r.quiz);if(r.finished)allowed=0
+if(!window.YT?.Player)return notice('YouTube unavailable. Check connection and reopen lesson.')
+$('#video').innerHTML='<div class=screen><div id=yt></div></div><article class=line><button onclick="player.playVideo()">Play</button><button onclick="player.pauseVideo()">Pause</button><span id=status>Press play</span></article>'
+let prev=allowed,saved=0
+player=new YT.Player('yt',{videoId:r.video,playerVars:{controls:0,disablekb:1,start:allowed,playsinline:1,origin:location.origin},events:{onError:()=>notice('Video unavailable. Check embedding permissions.'),onReady:()=>{
+timer=setInterval(async()=>{
+if(busy||lesson!==x)return
+let t=player.getCurrentTime(),state=player.getPlayerState()
+if(document.hidden){player.pauseVideo();return}
+if(player.getPlaybackRate()!==1)player.setPlaybackRate(1)
+if(t>prev+2||t>allowed+7){player.seekTo(allowed,true);t=allowed}
+prev=t
+if(state!==1&&state!==0)return
+if(player.getDuration()&&Math.abs(player.getDuration()-x.duration)>1.5){player.pauseVideo();return notice('Video length differs from course settings. Contact administrator.')}
+if(Date.now()-saved<(state===0?1000:4000))return
+busy=true;saved=Date.now()
+try{let res=await api('watch',{cid,mid,pos:state===0&&t>=x.duration-1?x.duration:Math.floor(t)})
+if(lesson!==x)return
+allowed=r.finished?Math.floor(t):res.pos;$('#status').textContent=allowed+' / '+x.duration+' seconds saved'
+if(res.finished&&(!r.finished||state===0)){await outline();notice('Video completed.')}
+}finally{busy=false}
+},400)
+}}})}
+function exam(q){$('#test').innerHTML='<form data-a=submit><h2>'+lesson.kind+'</h2><p>Answer all questions correctly to pass.</p>'+q.map(([title,...choices],k)=>'<fieldset><legend>'+esc(title)+'</legend>'+choices.map((v,j)=>`<label><input type=radio required style="width:auto" name="a${k}" value="${j+1}"> ${esc(v)}</label>`).join('')+'</fieldset>').join('')+'<button>Submit answers</button></form>'}
+refresh().catch(e=>{if(e.message!=='Sign in again')notice(e.message)})
+</script><script async src="https://www.youtube.com/iframe_api"></script></html>

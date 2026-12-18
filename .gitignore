@@ -1,0 +1,8 @@
+.env*
+.staff-academy/
+*.db*
+*.sqlite*
+*.log
+*Access*.txt
+*.zip
+.hostinger/
